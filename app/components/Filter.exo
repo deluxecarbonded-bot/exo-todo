@@ -1,0 +1,5 @@
+component Filter(label, value, current) {
+  button.filter(class={value == current ? "active" : ""})
+    "{label}"
+    on click -> setFilter({value})
+}

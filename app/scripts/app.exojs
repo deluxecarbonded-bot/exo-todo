@@ -1,0 +1,29 @@
+state items     = []
+state draft     = ""
+state filter    = "all"
+state nextId    = 1
+
+computed remaining = items.filter(t => !t.done).length
+computed visible   =
+  filter == "active" ? items.filter(t => !t.done) :
+  filter == "done"   ? items.filter(t =>  t.done) :
+                       items
+
+action setDraft(v)   { draft = v }
+action setFilter(f)  { filter = f }
+action add {
+  if draft != "" {
+    items = items + [{ id: nextId, text: draft, done: false }]
+    nextId = nextId + 1
+    draft = ""
+  }
+}
+action toggle(id) {
+  items = items.map(t => t.id == id ? { ...t, done: !t.done } : t)
+}
+action remove(id) {
+  items = items.filter(t => t.id != id)
+}
+action clearDone {
+  items = items.filter(t => !t.done)
+}

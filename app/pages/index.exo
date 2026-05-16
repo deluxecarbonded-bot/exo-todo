@@ -1,0 +1,28 @@
+@page "/" layout="main" title="Todos" {
+  section.hero {
+    h1 "Todo"
+    p.lead "{remaining} tasks left."
+  }
+
+  section.input-row {
+    input.todo-input(type="text", placeholder="What needs doing?", value={draft})
+      on input -> setDraft(event.value)
+    button.btn.primary "Add" on click -> add()
+  }
+
+  section.filters {
+    Filter(label="All",     value="all",    current={filter})
+    Filter(label="Active",  value="active", current={filter})
+    Filter(label="Done",    value="done",   current={filter})
+  }
+
+  section.list {
+    div.empty-wrap(if={visible.length == 0}) {
+      EmptyState(message="Nothing here yet — add a task above.")
+    }
+    div.todos(if={visible.length > 0}) {
+      // The runtime renders one per-item via a for-each loop in script land
+      slot.list
+    }
+  }
+}

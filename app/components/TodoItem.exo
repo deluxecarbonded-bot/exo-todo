@@ -1,0 +1,7 @@
+component TodoItem(text, done, id) {
+  div.todo {
+    input(type="checkbox", checked={done}) on change -> toggle({id})
+    span.todo-text(class={done ? "done" : ""}) "{text}"
+    button.btn-ghost "✕" on click -> remove({id})
+  }
+}

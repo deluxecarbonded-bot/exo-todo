@@ -1,0 +1,7 @@
+{
+  "name": "exo-todo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "build": "exo build", "dev": "exo dev" },
+  "dependencies": { "exosys": "^0.1.1" }
+}

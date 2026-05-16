@@ -1,0 +1,6 @@
+component EmptyState(message) {
+  div.empty {
+    div.empty-icon ":sparkle:"
+    p.empty-message "{message}"
+  }
+}

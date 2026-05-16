@@ -1,0 +1,11 @@
+@layout main {
+  div.app {
+    nav.topbar {
+      a.brand "Exo" -> "/"
+      span.spacer
+      a "About" -> "/about"
+    }
+    main.content { slot }
+    footer.fine "Built with :sparkle: Exo Framework"
+  }
+}

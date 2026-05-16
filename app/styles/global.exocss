@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+html, body { background: #08080c  color: #f5f5fa  margin: 0  font-family: Inter,sans-serif }
+.app { min-height: 100vh  display: flex  flex-direction: column }
+.topbar { display: flex  align-items: center  padding: 16 24  border-bottom: 1px solid #1a1a22 }
+.brand { color: #7c5cff  font-weight: 800  text-decoration: none }
+.spacer { flex: 1 }
+.content { flex: 1  padding: 32  max-width: 960  margin: 0 auto  width: 100% }
+.fine { text-align: center  padding: 16  color: #555  font-size: 12 }
+.btn { padding: 10 20  border-radius: 999px  border: 1px solid #333  background: #1a1a22  color: #f5f5fa  cursor: pointer  font-size: 16 }
+.btn.primary { background: #7c5cff  border-color: #7c5cff }
+.btn:hover { transform: translateY(-2px) }
+.card { padding: 20  border-radius: 14  background: #11111a  border: 1px solid #222 }
+.grid { display: grid  gap: 16 }
+
+.input-row { display: flex  gap: 8  margin-top: 24 }
+.todo-input { flex: 1  padding: 12 16  border-radius: 999px  background: #11111a  border: 1px solid #333  color: #f5f5fa  font-size: 16 }
+
+.filters { display: flex  gap: 8  margin-top: 16 }
+.filter { padding: 6 14  border-radius: 999px  background: transparent  border: 1px solid #333  color: #888  cursor: pointer }
+.filter.active { background: #7c5cff  border-color: #7c5cff  color: white }
+
+.todo { display: flex  align-items: center  gap: 12  padding: 12  border-bottom: 1px solid #1a1a22 }
+.todo-text { flex: 1 }
+.todo-text.done { text-decoration: line-through  color: #666 }
+.btn-ghost { background: transparent  border: 0  color: #666  cursor: pointer  font-size: 18 }
+
+.empty { text-align: center  padding: 48  color: #555 }
+.empty-icon { font-size: 48 }

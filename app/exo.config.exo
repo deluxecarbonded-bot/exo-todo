@@ -1,0 +1,2 @@
+@meta  { title: "Exo Todo"  description: "A reactive todo list" }
+@theme { primary: #7c5cff  bg: #08080c  fg: #f5f5fa  radius: 14 }

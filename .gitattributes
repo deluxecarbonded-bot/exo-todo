@@ -1,0 +1,6 @@
+*.exo      linguist-detectable=true linguist-language=HTML
+*.exocss   linguist-detectable=true linguist-language=CSS
+*.exojs    linguist-detectable=true linguist-language=JavaScript
+*.exouni   linguist-detectable=true linguist-language=YAML
+public/**  linguist-generated=true
+node_modules/** linguist-vendored=true
